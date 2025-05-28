@@ -6,3 +6,6 @@ Welcome to the Money_Pit wiki!
 
 2. Crossing at TX-21
 ![Hobbs_at_TX21](https://github.com/user-attachments/assets/2f84f0cf-4113-4958-b617-3b2c9e2efe64)
+
+Hobbs Creek starts at 545 ft
+![hobbs-topo](https://github.com/user-attachments/assets/b40b4ea7-51d3-4941-89ca-4a0dc018e2c9)
