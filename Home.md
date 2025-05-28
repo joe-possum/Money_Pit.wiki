@@ -12,3 +12,6 @@ Hobbs Creek starts at 545 ft
 Ending at Cedar Creek at 400 ft.
 
 Cedar Creek terminates at Colorado River at 310 ft.
+
+Colorado River passes Smithville Airport at 290 ft, La Grange at 220 ft, Columbus at 190 - 175 ft, Wharton at 90 ft.  Enters Gulf at Matagorda.
+
